@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:contact`: `.contact__form` `.contact__status`
-  - `scene-script:drop`: `.drop__photo`
-  - `scene-script:lookbook`: `.look__pin` `.look__track`
-  - `scene-script:repair`: `.rep__cards`
-  - `scene-script:club`: `.club__lane`
-  - `scene-script:contact`: `.contact__mark` `.cm__word`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Say hello` is 9.
 - The big "Say hello" wordmark has style="--len:9", the character count that CSS uses to size it; scene:contact splits the two words into letters, so keep the markup of two words in their own spans.
 - The lookbook rail is CSS under [data-8b-live]: the scene script wraps the stage in a taller room and measures how much wider the row is than the screen, so you can add or remove looks and the hold follows. The static layout is a CSS grid of cards.
@@ -40,7 +33,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - "Join a run" button in the run club section: now #contact; owner's target: your run club sign-up or group chat link.
 - "Directions" links in the two store cards: now a Google Maps search for the city only (Rotterdam); owner's target: a map link to each of your stores.
 - Contact form: now action="#contact": nothing is sent, the script only shows a thank-you line; owner's target: a form service address (Formspree, Netlify Forms).
-- The form in `#contact` (fields `name`, `email`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name STRADE (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (13, Unsplash: drop 1, lookbook 5, wear-test 1, repair 3, stores 2, club 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
