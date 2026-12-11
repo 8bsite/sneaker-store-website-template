@@ -1,0 +1,11 @@
+/* scene:drop: from the HTML version's <style data-8b-part="scene:drop"> block */
+@layer template.scenes {
+[data-8b-live] #drop .drop__photo:not([data-set]) > img { visibility: hidden; }
+[data-8b-live] #drop .drop__photo[data-tiled] { overflow: visible; background: transparent; }
+[data-8b-live] #drop .drop__photo[data-tiled][data-set] { overflow: hidden; }
+[data-8b-live] #drop .drop__photo[data-set] .drop__tiles { visibility: hidden; }
+[data-8b-live] #drop .drop__tiles { position: absolute; inset: 0; pointer-events: none; }
+[data-8b-live] #drop .drop__tile { position: absolute; overflow: hidden; will-change: translate, rotate; animation-name: drop-tile; animation-duration: 1s; animation-delay: calc(0.2s + var(--drop-delay)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #drop .drop__tile img { position: absolute; max-width: none; object-fit: cover; object-position: 50% 60%; }
+@keyframes drop-tile { 0% { translate: var(--drop-x) var(--drop-y); rotate: var(--drop-turn); } 100% { translate: 0% 0%; rotate: 0deg; } }
+}

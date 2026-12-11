@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my shop: name, city, the current drop with name, price, pair count, sizes and release date, look prices, repair terms, two store addresses and hours, run club time, shipping and returns, contacts>. Replace the euro prices, Porto and Rotterdam details and VAT line first. Motion is CSS scroll-driven animation plus the inline motion kit: keep the gate script, ids, data-8b-section, data-8b-motion, data-8b-items and the selectors AGENTS.md lists; add no animation library. Never invent prices, hours or addresses; ask me.
 ```
 
-Give the agent the drop facts first: name, price, pair count, sizes, materials, release date and shop link, then both store addresses, hours and repair terms. It replaces the demo euro prices, Porto workshop, Rotterdam stores and VAT line, and points the reminder, bag, repair and run buttons at real pages. As a sneaker store website template for Claude Code or Cursor it works when the agent asks for missing prices and hours instead of inventing them, even when [an agent builds the whole shop](https://8b.com/templates/vibe-coding/).
+Give the agent the drop facts first: name, price, pair count, sizes, materials, release date and shop link, then both store addresses, hours and repair terms. It replaces the demo euro prices, Porto workshop, Rotterdam stores and VAT line, and points the reminder, bag, repair and run buttons at real pages. As a sneaker store website template for Claude Code or Cursor it works when the agent asks for missing prices and hours instead of inventing them, even when an agent builds the whole shop from a [website template for vibe coding](https://8b.com/templates/vibe-coding/).
 
 No agent? Click **[Use this template](https://github.com/new?template_name=sneaker-store-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -64,7 +64,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=sneak
 No, not by itself. The bag, saved looks and members icons only scroll to a section, and the file has no cart, wishlist or login. Point them at your cart or checkout page and a member or wishlist page, or remove the icons. The template presents the drop and does not take payment.
 
 **Where does the contact form send its messages?**  
-Nowhere yet. The form needs a name, an email and a message, then shows a thank-you line and clears the fields without sending anything. Connect Formspree or Netlify Forms before publishing, or delete the form and its script. Without JavaScript it posts to the page itself, which also sends nothing.
+Nowhere yet. The form needs a name, an email and a message, then shows a thank-you line and clears the fields without sending anything. Connect Formspree or Netlify Forms before publishing, or delete the form and its script. Without JavaScript it posts to the page itself, which also sends nothing. For a React build, the repo nextjs folder is a [React site template](https://8b.com/templates/react/) with the form as a client component, and it needs the same connection to a service.
 
 **Does it work in every browser and with reduced motion?**  
 Yes. Without CSS scroll-driven animations (Firefox today) or with reduced motion on, the page shows its finished static layout: the drop photo whole, the looks as a grid of cards, the repair cards in their row, the wordmark in place, with ordinary scrolling. The navigation bar still hides as you scroll down, and hover effects remain.
@@ -77,6 +77,15 @@ As a streetwear brand website template it suits a shop with one hero release, a 
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, map, email, phone, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/sneaker-store-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

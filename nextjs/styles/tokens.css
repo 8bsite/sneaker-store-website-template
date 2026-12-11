@@ -1,0 +1,20 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #f4f7ec;
+  --color-2: #121411;
+  --color-3: #c6ef4e;
+  --color-4: #e5eadb;
+  --color-5: #cfd6c3;
+  --color-6: #ffffff;
+  --color-8: #a9ae9f;
+  --color-9: #1f231d;
+  --color-10: #5d6254;
+  --font-1: "Schibsted Grotesk", "Schibsted Grotesk Fallback", Arial, sans-serif;
+  --font-2: "Host Grotesk", "Host Grotesk Fallback", Arial, sans-serif;
+  --radius-1: 24px;
+  --radius-2: 999px;
+  --radius-3: 14px;
+  --space-1: clamp(16px, 3.4vw, 48px);
+}
+}

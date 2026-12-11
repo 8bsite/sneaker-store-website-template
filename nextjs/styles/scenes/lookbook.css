@@ -1,0 +1,24 @@
+/* scene:lookbook: from the HTML version's <style data-8b-part="scene:lookbook"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #lookbook { padding: 0; }
+    [data-8b-live] #lookbook .look__pin { height: 100svh; display: flex; align-items: center; overflow: hidden; }
+    [data-8b-live] #lookbook .look__track { display: flex; flex-wrap: nowrap; align-items: center; width: max-content; padding-top: 48px; }
+    [data-8b-live] #lookbook .look__intro { flex: none; width: clamp(260px, 26vw, 380px); }
+    [data-8b-live] #lookbook .look__card { flex: none; width: clamp(240px, min(28vw, 50svh), 400px); }
+    [data-8b-live] #lookbook .look__photo img { width: 116%; max-width: none; margin-left: -8%; }
+    @media (max-width: 899.98px) {
+      [data-8b-live] #lookbook .look__intro { width: 78vw; }
+      [data-8b-live] #lookbook .look__card { width: min(72vw, 46svh); }
+    }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #lookbook .look-pin-room { view-timeline: --lookbook-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #lookbook .look__pin { position: sticky; top: 0%; }
+[data-8b-live] #lookbook .look-pin-room > .look-pin-room-space { height: var(--lookbook-d, 0px); }
+[data-8b-live] #lookbook .look__track { animation-name: lookbook-div-look-track-translate; animation-timeline: --lookbook-t1; animation-range: contain 0% contain 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #lookbook .look__track > .look__card > .look__photo > img { animation-name: lookbook-figure-look-photo-img-translate; animation-timeline: --lookbook-t1; animation-range: contain 0% contain 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes lookbook-div-look-track-translate { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--lookbook-d, 0px)) 0px; } }
+@keyframes lookbook-figure-look-photo-img-translate { 0% { translate: 6% 0px; } 100% { translate: 0px 0px; } }
+}

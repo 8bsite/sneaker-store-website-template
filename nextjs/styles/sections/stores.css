@@ -1,0 +1,20 @@
+/* section:stores: from the HTML version's <style data-8b-part="section:stores"> block */
+@layer template.sections {
+  #stores { overflow-x: clip; padding: clamp(60px, 10vh, 120px) var(--space-1) clamp(80px, 14vh, 150px); }
+  #stores > h2 { margin-bottom: clamp(36px, 6vh, 70px); }
+  #stores > h2 .ln { display: block; }
+  #stores .st__list { display: grid; gap: clamp(40px, 8vh, 90px); }
+  #stores .st__store { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; align-items: center; padding-top: clamp(24px, 4vh, 40px); border-top: 1px dashed var(--color-5); }
+  #stores .st__photo { grid-column: 1 / span 6; aspect-ratio: 3 / 2; }
+  #stores .st__info { grid-column: 8 / span 5; display: grid; gap: 16px; justify-items: start; }
+  #stores .st__store:nth-child(even) .st__photo { grid-column: 7 / span 6; grid-row: 1; }
+  #stores .st__store:nth-child(even) .st__info { grid-column: 1 / span 5; grid-row: 1; }
+  #stores .st__name { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; font-family: var(--font-1); font-size: clamp(38px, 4.4vw, 64px); font-weight: 600; font-stretch: 100%; line-height: .9; text-transform: uppercase; }
+  #stores .st__hours { border-collapse: collapse; }
+  #stores .st__hours th { padding: 4px 24px 4px 0; text-align: left; font-weight: 500; color: var(--color-10); }
+  #stores .st__hours td { padding: 4px 0; font-weight: 600; }
+  @media (max-width: 899.98px) {
+    #stores .st__store { grid-template-columns: 1fr; row-gap: 20px; }
+    #stores .st__photo, #stores .st__info, #stores .st__store:nth-child(even) .st__photo, #stores .st__store:nth-child(even) .st__info { grid-column: 1; grid-row: auto; }
+  }
+}

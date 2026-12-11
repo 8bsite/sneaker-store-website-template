@@ -1,0 +1,7 @@
+/* scene:club: from the HTML version's <style data-8b-part="scene:club"> block */
+@layer template.scenes {
+[data-8b-live] #club .club__lanes { view-timeline: --club-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #club .club__panel { overflow-x: clip; overflow-y: clip; }
+[data-8b-live] #club .club__lanes > li > .club__run { animation-name: club-run; animation-timeline: --club-t1; animation-range: cover 4vh cover calc(100% - 72vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes club-run { 0% { translate: calc(var(--club-lane, 0px) * var(--club-share, 0.3)) 0px; } 100% { translate: 0px 0px; } }
+}

@@ -1,0 +1,18 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+  #footer { position: relative; overflow: hidden; margin: 0 var(--space-1) var(--space-1); padding: clamp(32px, 5vw, 64px); border-radius: var(--radius-1); background: var(--color-2); color: var(--color-6); }
+  #footer .foot__top { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; row-gap: 28px; align-items: start; }
+  #footer .foot__logo { grid-column: 1 / span 4; font-family: var(--font-1); font-size: clamp(56px, 6.4vw, 120px); font-weight: 700; font-stretch: 100%; line-height: .82; text-decoration: none; }
+  #footer nav { grid-column: 6 / span 3; }
+  #footer nav ul { display: grid; gap: 10px; }
+  #footer .foot__visit { grid-column: 10 / span 3; display: grid; gap: 14px; color: var(--color-8); }
+  #footer .foot__visit strong { display: block; font-weight: 600; color: var(--color-6); }
+  #footer .foot__small { margin-top: clamp(36px, 6vh, 64px); padding-top: 18px; border-top: 1px dashed var(--color-9); color: var(--color-8); }
+  #footer :focus-visible { outline-color: var(--color-3); }
+  @media (max-width: 899.98px) {
+    #footer .foot__top { grid-template-columns: 1fr 1fr; }
+    #footer .foot__logo { grid-column: 1 / -1; }
+    #footer nav { grid-column: 1; }
+    #footer .foot__visit { grid-column: 2; }
+  }
+}

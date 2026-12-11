@@ -1,0 +1,18 @@
+/* section:repair: from the HTML version's <style data-8b-part="section:repair"> block */
+@layer template.sections {
+  #repair { position: relative; overflow-x: clip; padding: clamp(80px, 14vh, 150px) var(--space-1); }
+  #repair .rep__head { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; align-items: end; margin-bottom: clamp(36px, 7vh, 80px); }
+  #repair .rep__head h2 { grid-column: 1 / span 6; }
+  #repair .rep__head h2 .ln { display: block; }
+  #repair .rep__head div { grid-column: 8 / span 5; display: grid; gap: 20px; justify-items: start; }
+  #repair .rep__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); }
+  #repair .rep__card { display: grid; gap: 14px; align-content: start; padding: 12px 12px 22px; }
+  #repair .rep__card .m-frame { aspect-ratio: 4 / 3; border-radius: var(--radius-3); }
+  #repair .rep__step { padding: 0 8px; font-family: var(--font-1); font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; font-stretch: 100%; line-height: 1; text-transform: uppercase; }
+  #repair .rep__card p { padding: 0 8px; }
+  @media (max-width: 899.98px) {
+    #repair .rep__head { grid-template-columns: 1fr; row-gap: 20px; }
+    #repair .rep__head h2, #repair .rep__head div { grid-column: 1; }
+    #repair .rep__cards { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+  }
+}

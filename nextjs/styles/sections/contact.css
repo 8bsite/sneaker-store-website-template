@@ -1,0 +1,19 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+  #contact { position: relative; overflow-x: clip; padding: clamp(60px, 10vh, 120px) var(--space-1) clamp(60px, 10vh, 110px); border-top: 1px dashed var(--color-5); }
+  #contact .contact__mark { font-size: min(340px, calc((100vw - 2 * var(--space-1)) / (var(--len) * .61))); text-align: center; }
+  #contact .contact__mark .cm__word { display: inline-block; }
+  #contact .contact__body { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; row-gap: 32px; margin-top: clamp(28px, 6vh, 64px); }
+  #contact .contact__details { grid-column: 1 / span 5; display: grid; gap: 24px; align-content: start; }
+  #contact .contact__lines { display: grid; gap: 14px; }
+  #contact .contact__lines dt { color: var(--color-10); }
+  #contact .contact__form { grid-column: 7 / span 6; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  #contact .contact__form label { display: grid; gap: 6px; }
+  #contact .contact__form .is-wide { grid-column: 1 / -1; }
+  #contact .contact__status { grid-column: 1 / -1; font-weight: 600; }
+  @media (max-width: 899.98px) {
+    #contact .contact__body { grid-template-columns: 1fr; }
+    #contact .contact__details, #contact .contact__form { grid-column: 1; }
+  }
+  @media (max-width: 520px) { #contact .contact__form { grid-template-columns: 1fr; } }
+}

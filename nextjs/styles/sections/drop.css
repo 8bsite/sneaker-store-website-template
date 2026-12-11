@@ -1,0 +1,35 @@
+/* section:drop: from the HTML version's <style data-8b-part="section:drop"> block */
+@layer template.sections {
+  #drop { position: relative; overflow-x: clip; padding: clamp(80px, 14vh, 150px) var(--space-1); }
+  #drop .drop__head { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; align-items: end; margin-bottom: clamp(28px, 5vh, 56px); }
+  #drop .drop__head h2 { grid-column: 1 / span 7; }
+  #drop .drop__head h2 .ln { display: block; }
+  #drop .drop__head p { grid-column: 9 / span 4; }
+  #drop .drop__body { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; align-items: start; }
+  #drop .drop__photo { grid-column: 1 / span 7; aspect-ratio: 4 / 3; }
+  #drop .drop__photo > img { object-position: 50% 60%; }
+  #drop .drop__side { grid-column: 8 / span 5; display: grid; gap: 24px; }
+  #drop .drop__specs { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px dashed var(--color-5); border-left: 1px dashed var(--color-5); }
+  #drop .drop__specs > div { padding: 16px 18px 22px; border-right: 1px dashed var(--color-5); border-bottom: 1px dashed var(--color-5); }
+  #drop .drop__specs > div:first-child { grid-column: 1 / -1; }
+  #drop .drop__specs dt { margin-bottom: 8px; color: var(--color-10); }
+  #drop .drop__specs dd.drop__price { font-family: var(--font-1); font-size: 44px; font-weight: 600; font-stretch: 100%; line-height: 1; }
+  #drop .drop__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+  @media (max-width: 899.98px) {
+    #drop .drop__head, #drop .drop__body { grid-template-columns: 1fr; row-gap: 18px; }
+    #drop .drop__head h2, #drop .drop__head p, #drop .drop__photo, #drop .drop__side { grid-column: 1; }
+    #drop .drop__side { margin-top: 10px; }
+  }
+  #drop .drop__head, #drop .drop__side { position: relative; z-index: 1; }
+  #drop .drop__head h1 { grid-column: 1 / span 7; }
+  #drop .drop__head h1 .ln { display: block; }
+  @media (max-width: 899.98px) {
+    #drop .drop__head h1 { grid-column: 1; }
+    #drop .drop__side { display: contents; }
+    #drop .drop__cta { order: -1; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #drop .drop__head p { animation: drop-rise .9s cubic-bezier(.2, .75, .2, 1) .2s backwards; }
+  }
+  @keyframes drop-rise { from { transform: translateY(24px); opacity: 0; } }
+}

@@ -1,0 +1,20 @@
+/* section:lookbook: from the HTML version's <style data-8b-part="section:lookbook"> block */
+@layer template.sections {
+  #lookbook { position: relative; overflow-x: clip; padding: clamp(60px, 10vh, 120px) 0; }
+  #lookbook .look__track { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.4vw, 32px); padding: 0 var(--space-1); }
+  #lookbook .look__intro { display: grid; align-content: start; gap: 20px; }
+  #lookbook .look__intro h2 { font-size: clamp(40px, 4.5vw, 66px); }
+  #lookbook .look__intro h2 .ln { display: block; }
+  #lookbook .look__intro p { max-width: 30ch; }
+  #lookbook .look__card { display: grid; gap: 14px; align-content: start; }
+  #lookbook .look__photo { aspect-ratio: 3 / 4; }
+  #lookbook .look__name { font-family: var(--font-1); font-size: clamp(24px, 2.6vw, 36px); font-weight: 600; font-stretch: 100%; line-height: .95; text-transform: uppercase; }
+  #lookbook .look__items li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px dashed var(--color-5); }
+  @media (max-width: 899.98px) {
+    #lookbook .look__track { grid-template-columns: 1fr 1fr; }
+    #lookbook .look__intro { grid-column: 1 / -1; }
+  }
+  @media (max-width: 560px) {
+    #lookbook .look__track { grid-template-columns: 1fr; }
+  }
+}

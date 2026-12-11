@@ -1,0 +1,22 @@
+/* section:wear-test: from the HTML version's <style data-8b-part="section:wear-test"> block */
+@layer template.sections {
+  #wear-test { overflow-x: clip; padding: clamp(80px, 14vh, 150px) var(--space-1); display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 12px; row-gap: 40px; align-items: start; }
+  #wear-test .wt__head { grid-column: 1 / span 7; display: grid; gap: 22px; }
+  #wear-test .wt__head h2 { font-size: clamp(40px, 5vw, 80px); }
+  #wear-test .wt__head h2 .ln { display: block; }
+  #wear-test .wt__head p { max-width: 52ch; }
+  #wear-test .wt__photo { grid-column: 9 / span 4; grid-row: 1 / span 2; aspect-ratio: 4 / 5; }
+  #wear-test .wt__photo img { object-position: 40% 50%; }
+  #wear-test .wt__log { grid-column: 1 / span 7; width: 100%; border-collapse: collapse; }
+  #wear-test .wt__log th { padding: 10px 12px 10px 0; text-align: left; color: var(--color-10); border-bottom: 1px solid var(--color-2); }
+  #wear-test .wt__log td { padding: 14px 12px 14px 0; vertical-align: top; border-bottom: 1px dashed var(--color-5); }
+  #wear-test .wt__log td:first-child { font-weight: 600; }
+  #wear-test .wt__log td:first-child span { display: block; font-weight: 400; color: var(--color-10); }
+  @media (max-width: 899.98px) {
+    #wear-test { grid-template-columns: 1fr; }
+    #wear-test .wt__head, #wear-test .wt__log { grid-column: 1; }
+    #wear-test .wt__photo { grid-column: 1; grid-row: 2; width: 82%; }
+    #wear-test .wt__head h2 { font-size: clamp(28px, 8.6vw, 60px); }
+    #wear-test .wt__log th:nth-child(3), #wear-test .wt__log td:nth-child(3) { display: none; }
+  }
+}
