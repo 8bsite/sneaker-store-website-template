@@ -14,10 +14,10 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Say hello` is 9.
 - The big "Say hello" wordmark has style="--len:9", the character count that CSS uses to size it; scene:contact splits the two words into letters, so keep the markup of two words in their own spans.
-- The lookbook rail is CSS under [data-8b-live]: the scene script wraps the stage in a taller room and measures how much wider the row is than the screen, so you can add or remove looks and the hold follows. The static layout is a CSS grid of cards.
+- The lookbook rail is CSS inside the motion style block: the scene script wraps the stage in a taller room and measures how much wider the row is than the screen, so you can add or remove looks and the hold follows. The static layout is a CSS grid of cards.
 - The repair cards are a three-column CSS grid; a fourth card would need a new grid rule, and scene:repair spreads them from the middle card on desktop.
 - Headings are split into lines by the .ln spans inside them; keep one span per visual line so the slab effect can slide each line.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f4f7ec (page background and the top bar), `--color-2` #121411 (text, button hover fill, the run club panel and the footer background), `--color-3` #c6ef4e (the accent: button fill, badges, run club paces, open FAQ plus), `--color-4` #e5eadb (icon circles, image frame backing, the closed FAQ plus), `--color-5` #cfd6c3 (dashed rules and form field borders), `--color-6` #ffffff (repair cards, form fields, text on the dark panels), `--color-8` #a9ae9f (run club paragraph and group labels, footer address and small print), `--color-9` #1f231d (dashed rules inside the run club panel and the footer), `--color-10` #5d6254 (spec labels, wear-test column heads, hours labels, contact labels); body text needs 4.5:1 contrast.
@@ -55,10 +55,10 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the lookbook is a plain grid and the drop photo stays whole, which is fine; the contact form posts to #contact and sends nothing. Connect a form service before publishing.
-- Without CSS scroll-driven animation support (Firefox today) or with reduced motion on, the page shows its finished layout: the drop photo whole, the looks as a grid, the repair cards in their row, the run club lines and the wordmark in place, with the browser's own scrolling. The top bar still hides on scroll down.
+- Without CSS scroll-driven animation support (older browsers) or with reduced motion on, the page shows its finished layout: the drop photo whole, the looks as a grid, the repair cards in their row, the run club lines and the wordmark in place, with the browser's own scrolling. The top bar still hides on scroll down.
 - The top bar has no phone menu: below 640 px it keeps the three links and only the members icon (saved looks and bag are hidden), and at 375 px the links are 13 px.
 - The bag, saved looks and members icons only scroll to a section; there is no cart, wishlist or login in the file.
 - The lookbook rail holds the section while it runs; on very short landscape screens the cards get small because their width follows the screen height.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and STRADE left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and STRADE left only in class names.
