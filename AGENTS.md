@@ -22,7 +22,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - Headings are split into lines by the .ln spans inside them; keep one span per visual line so the slab effect can slide each line.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #f4f7ec (page background and the top bar), `--color-2` #121411 (text, button hover fill, the run club panel and the footer background), `--color-3` #c6ef4e (the accent: button fill, badges, run club paces, open FAQ plus), `--color-4` #e5eadb (icon circles, image frame backing, the closed FAQ plus), `--color-5` #cfd6c3 (dashed rules and form field borders), `--color-6` #ffffff (repair cards, form fields, text on the dark panels), `--color-8` #a9ae9f (run club paragraph and group labels, footer address and small print), `--color-9` #1f231d (dashed rules inside the run club panel and the footer), `--color-10` #5d6254 (spec labels, wear-test column heads, hours labels, contact labels); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, map, email, phone, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
